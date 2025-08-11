@@ -30,7 +30,7 @@ Ensure you have installed:
 1. **Clone the repository** (or extract the provided backend zip):
    ```bash
    git clone <your_repo_url>
-   cd slack-connect-backend
+   cd backend
    ```
 
 2. **Install dependencies**:
@@ -40,13 +40,13 @@ Ensure you have installed:
 
 3. **Configure environment variables**: Create a `.env` file in the backend folder:
    ```env
-   PORT=3000
-   MONGO_URI=mongodb://localhost:27017/slack-connect
-   SLACK_CLIENT_ID=your_slack_client_id
-   SLACK_CLIENT_SECRET=your_slack_client_secret
+   PORT=8000
+   SLACK_CLIENT_ID=275696246854843
+   SLACK_CLIENT_SECRET=yyEYhl13pn9wfTolDY4v5HzIIFw
    SLACK_REDIRECT_URI=http://localhost:3000/api/slack/oauth/callback
-   ```
+   MONGO_URI=mongodb+srv://dashbadrinarayan807:<db_password>@cluster0.ec294.mongodb.net/
 
+   
 4. **Run the backend**:
    ```bash
    npm run dev
@@ -58,7 +58,7 @@ Ensure you have installed:
 
 1. **Navigate to the frontend folder**:
    ```bash
-   cd ../slack-connect-frontend
+   cd ../frontend
    ```
 
 2. **Install dependencies**:
@@ -68,7 +68,7 @@ Ensure you have installed:
 
 3. **Configure environment variables**: Create a `.env` file in the frontend folder:
    ```env
-   VITE_API_URL=http://localhost:3000
+   VITE_API_URL=http://localhost:8000
    ```
 
 4. **Run the frontend**:
